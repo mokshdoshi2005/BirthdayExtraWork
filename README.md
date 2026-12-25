@@ -17,3 +17,4 @@ In `index.html`, change `og:image` to the full address (`https://your-site/og-im
 ## Notes
 - Artwork, GIFs and music are embedded in `index.html`. Fonts load from Google Fonts.
 - `noindex` asks search engines not to list the page. It does not make it private.
+- from `@meilochii` on Instagram: (`https://www.instagram.com/reels/DghOgkSyCiv/`) 
